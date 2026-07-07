@@ -1,7 +1,7 @@
 name: Reusable — Update GitOps Image Tag
 
 #   Shared reusable workflow — same copy lives in zen-pharma-backend.
-# Called by the frontend CI after a successful image push to ECR.
+#   Called by the frontend CI after a successful image push to ECR.
 on:
   workflow_call:
     inputs:
